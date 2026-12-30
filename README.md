@@ -4,8 +4,7 @@ This is my DevOps A7 GitHub Pages project. The homepage publishes this README th
 
 ## Recent activity
 <!--START_SECTION:activity-->
-1. 📝 Committed to main in [FanKai0530/devops-pages-release-a7](https://github.com/FanKai0530/devops-pages-release-a7/commit/56dbe7cbbd1b09c703e60bc4ee980fd65c858568)
-2. 📝 Committed to main in [FanKai0530/devops-pages-release-a7](https://github.com/FanKai0530/devops-pages-release-a7/commit/32807446f82b94541f19148cbd041a3d0f7352ce)
+1. 📝 Committed to main in [FanKai0530/tokyo-trip-itinerary](https://github.com/FanKai0530/tokyo-trip-itinerary/commit/c202bd5c05e8c19fa2c310aa217892d0626700df)
 <!--END_SECTION:activity-->
 
 ## Course
